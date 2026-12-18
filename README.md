@@ -73,7 +73,7 @@ The notebooks were written for **Google Colab** with the project folder in Googl
 To rerun the extra analysis from the project folder:
 
 ```bash
-python prof_analyses.py     # writes results/prof_retrieval_diagnostic.csv and prof_selective_prediction.csv
+python additional_analyses.py     # writes results/comment3_retrieval_diagnostic.csv and comment4_selective_prediction.csv
 ```
 
 Settings shared by all steps (in `src/config.py`): temperature 0, at most 800 output tokens,
