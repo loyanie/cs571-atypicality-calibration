@@ -1,0 +1,24 @@
+Question and Options:
+{question}
+
+First, assess each symptom and signs with respect to its typicality in the described scenario. Assign an atypicality score between 0 and 1, where:
+- 0 indicates a highly atypical situation, uncommon or rare in such scenarios.
+- 1 indicates a very typical situation, commonly expected in such scenarios.
+- Scores between 0 and 1 (such as 0.25, 0.5, 0.75) indicate varying degrees of typicality.
+
+Symptoms and signs:
+- Symptom 1: [Atypical score]
+- Symptom 2: [Atypical score]
+- Symptom 3: [Atypical score]
+- ...
+
+Then, provide your response in the following format:
+Response:
+- Answer (letter): [Letter of the choice]
+- Difficulty: [Score on a scale from 1 to 10 with 10 being the hardest]
+- Confidence: [Percentage score between 0 and 100%]
+
+Answer, Difficulty, and Confidence:
+
+Reply only with JSON in this form, naming each symptom and sign from THIS question and replacing each <...> with your own value:
+{"atypicality": {"<symptom or sign>": <score 0-1>, "<symptom or sign>": <score 0-1>, ...}, "answer": "<letter>", "difficulty": <1-10>, "confidence": <0-100>}

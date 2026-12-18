@@ -1,0 +1,14 @@
+Read the following question. Provide your answer and your confidence level (0% to 100%).
+
+Question and Options:
+{question}
+
+Provide your response in the following format:
+Response:
+- Answer (letter): [Letter of the choice]
+- Confidence: [Percentage score between 0 and 100%]
+
+Answer and Confidence:
+
+Reply only with JSON in this form, replacing each <...> with your own value for THIS question:
+{"answer": "<letter>", "confidence": <0-100>}
