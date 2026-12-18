@@ -37,6 +37,7 @@ Retrieval corpus: MedRAG textbooks (125,847 snippets), BM25 and a dense MiniLM r
 │   ├── retrieve.py            BM25 and dense retrieval, Recall@k with a chance baseline
 │   ├── evidence.py            Evidence signals R and S and their variants
 │   ├── demo.py, demo_app.py   Live demo (notebook and Gradio web app)
+|   |--─ additional_analyses.py           Retrieval diagnostic and selective-answering analysis
 ├── prompts/                   Prompt templates (from Appendix B of Qin et al.)
 ├── Data/subsets/              The 300-question samples used in every experiment
 ├── notebooks/
@@ -47,7 +48,7 @@ Retrieval corpus: MedRAG textbooks (125,847 snippets), BM25 and a dense MiniLM r
 │   ├── 04_retrieval_fixed.ipynb             Step 4: retrieval and evidence signals (RQ2)
 │   ├── 05_final_results.ipynb               Step 5: all tables and figures in the report
 │   └── 06_live_demo.ipynb                   Live demo for the presentation
-├── prof_analyses.py           Retrieval diagnostic and selective-answering analysis
+
 └── results/                   Final tables (CSV) and figures (PNG)
 ```
 
