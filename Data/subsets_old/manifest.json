@@ -1,0 +1,78 @@
+{
+  "created_utc": "2026-11-30T17:43:57+00:00",
+  "seed": 42,
+  "n_per_dataset": 300,
+  "sources": {
+    "mirage": {
+      "url": "https://raw.githubusercontent.com/Teddy-XiongGZ/MIRAGE/392943af99cd94cafd50a0de2e7fca24bbf65494/benchmark.json",
+      "repo": "https://github.com/Teddy-XiongGZ/MIRAGE",
+      "commit": "392943af99cd94cafd50a0de2e7fca24bbf65494",
+      "sha256": "6f7f08c64cd2efe02a5d0c247229813c90db345d9dd6e3a451b5d24146d0f8fa",
+      "file": "benchmark.json"
+    },
+    "pubmedqa_labeled": {
+      "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/1cbae8e92f72f20c8d3747cbb3bf5bc53554d997/data/ori_pqal.json",
+      "repo": "https://github.com/pubmedqa/pubmedqa",
+      "commit": "1cbae8e92f72f20c8d3747cbb3bf5bc53554d997",
+      "sha256": "8b3276be8942ebbd77f3ddcda12c1749bf0e490045a736fd8438ee40cf37a41d",
+      "file": "ori_pqal.json"
+    },
+    "cupcase": {
+      "url": "https://huggingface.co/datasets/ofir408/CupCase",
+      "hf_id": "ofir408/CupCase",
+      "split": "test"
+    }
+  },
+  "datasets": {
+    "medqa": {
+      "pool_size": 1273,
+      "file": "medqa_300.jsonl",
+      "n": 300,
+      "answer_dist": {
+        "A": 84,
+        "B": 72,
+        "C": 82,
+        "D": 62
+      },
+      "sha256": "590bb0dc2397f044fb1ace38388b419d423daa9af168335f6fe4a147b01a7c4d"
+    },
+    "medmcqa": {
+      "pool_size": 4183,
+      "file": "medmcqa_300.jsonl",
+      "n": 300,
+      "answer_dist": {
+        "A": 94,
+        "B": 78,
+        "C": 71,
+        "D": 57
+      },
+      "sha256": "e14bd1eb8b689302bd8a9b068dc2de26148fee22d2d66349d02a79f65d8b4c7e"
+    },
+    "pubmedqa": {
+      "pool_size": 500,
+      "file": "pubmedqa_300.jsonl",
+      "n": 300,
+      "answer_dist": {
+        "A": 165,
+        "B": 103,
+        "C": 32
+      },
+      "sha256": "1d91a556ba55d93e2df351e890c7ba8c6854da37923aba9ec3b7acefe93b33e3"
+    },
+    "cupcase": {
+      "pool_size": 3562,
+      "usable": 3508,
+      "hf_revision": "157a85b1a0fa6d0e25e5209a1cdaf41cf1ff8753",
+      "file": "cupcase_300.jsonl",
+      "n": 300,
+      "answer_dist": {
+        "A": 81,
+        "B": 63,
+        "C": 85,
+        "D": 71
+      },
+      "sha256": "9ba332e60808135423e62cdb1a1eb168765449aaed968e1212c989b7c2926e90"
+    }
+  },
+  "python": "3.13.15"
+}
