@@ -1,0 +1,10 @@
+model,dataset,method,n,unparsed,atyp_missing,n_ok,n_conf,conf_mean,conf_std,atyp_std,top_answer_share,warning
+Qwen/Qwen2.5-7B-Instruct,cupcase,atypical_presentations,20,0,0,20,4,0.885,0.061,0.154,0.4,
+Qwen/Qwen2.5-7B-Instruct,cupcase,atypical_scenario,20,0,0,20,3,0.865,0.046,0.0,0.4, atypicality never changes
+Qwen/Qwen2.5-7B-Instruct,cupcase,vanilla,20,0,0,20,3,0.91,0.058,,0.4,
+Qwen/Qwen2.5-7B-Instruct,medmcqa,atypical_presentations,20,1,0,19,3,0.863,0.028,0.182,0.368,
+Qwen/Qwen2.5-7B-Instruct,medmcqa,atypical_scenario,20,1,0,19,5,0.855,0.069,0.275,0.316,
+Qwen/Qwen2.5-7B-Instruct,medmcqa,vanilla,20,0,0,20,3,0.948,0.068,,0.35,
+Qwen/Qwen2.5-7B-Instruct,medqa,atypical_presentations,20,0,0,20,3,0.852,0.03,0.201,0.4,
+Qwen/Qwen2.5-7B-Instruct,medqa,atypical_scenario,20,0,0,20,3,0.862,0.036,0.168,0.45,
+Qwen/Qwen2.5-7B-Instruct,medqa,vanilla,20,0,0,20,3,0.862,0.067,,0.45,

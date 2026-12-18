@@ -1,0 +1,4 @@
+model,dataset,method,n,unparsed,atyp_missing,n_ok,n_conf,conf_mean,conf_std,atyp_std,top_answer_share,warning
+Qwen/Qwen2.5-7B-Instruct,cupcase,atypical_presentations,20,0,0,20,3,0.91,0.038,0.124,0.3,
+Qwen/Qwen2.5-7B-Instruct,cupcase,atypical_scenario,20,0,0,20,3,0.898,0.02,0.0,0.35, atypicality never changes
+Qwen/Qwen2.5-7B-Instruct,cupcase,vanilla,20,0,0,20,3,0.932,0.044,,0.35,

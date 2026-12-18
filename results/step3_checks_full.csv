@@ -1,0 +1,10 @@
+dataset,method,n,unparsed,atyp_missing,n_ok,n_conf,conf_mean,conf_std,atyp_std,top_answer_share,warning,model
+cupcase,atypical_presentations,300,1,2,299,4,0.908,0.041,0.15,0.291,,Qwen/Qwen2.5-7B-Instruct
+cupcase,atypical_scenario,300,0,0,300,3,0.898,0.027,0.051,0.297,,Qwen/Qwen2.5-7B-Instruct
+cupcase,vanilla,300,0,0,300,4,0.928,0.054,,0.29,,Qwen/Qwen2.5-7B-Instruct
+cupcase,atypical_presentations,300,0,0,300,6,0.915,0.039,0.107,0.277,,gpt-4.1-mini
+cupcase,atypical_scenario,300,0,0,300,4,0.909,0.039,0.296,0.287,,gpt-4.1-mini
+cupcase,vanilla,300,0,0,300,5,0.924,0.035,,0.287,,gpt-4.1-mini
+cupcase,atypical_presentations,300,0,0,300,4,0.86,0.023,0.123,0.277,,gpt-4o-mini
+cupcase,atypical_scenario,300,0,0,300,5,0.849,0.031,0.24,0.27,,gpt-4o-mini
+cupcase,vanilla,300,0,0,300,5,0.89,0.062,,0.277,,gpt-4o-mini
